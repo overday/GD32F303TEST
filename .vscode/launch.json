@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug GD32F303 with PWLINK2",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/gd32f303test.elf",
+      "configFiles": [
+        "${workspaceFolder}/openocd/pwlink2_gd32f303.cfg"
+      ],
+      "runToEntryPoint": "main",
+      "preLaunchTask": "build",
+      "showDevDebugOutput": "parsed"
+    }
+  ]
+}

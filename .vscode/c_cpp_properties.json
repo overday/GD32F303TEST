@@ -1,0 +1,22 @@
+{
+  "configurations": [
+    {
+      "name": "GD32F303",
+      "compilerPath": "C:/Program Files (x86)/Arm/GNU Toolchain mingw-w64-i686-arm-none-eabi/bin/arm-none-eabi-gcc.exe",
+      "intelliSenseMode": "gcc-arm",
+      "cStandard": "c11",
+      "defines": [
+        "USE_STDPERIPH_DRIVER",
+        "GD32F30X_HD"
+      ],
+      "includePath": [
+        "${workspaceFolder}/include",
+        "${workspaceFolder}/src",
+        "${workspaceFolder}/GD32F30x_Firmware_Library_V3.0.3/Firmware/CMSIS/GD/GD32F30x/Include",
+        "${workspaceFolder}/GD32F30x_Firmware_Library_V3.0.3/Firmware/CMSIS",
+        "${workspaceFolder}/GD32F30x_Firmware_Library_V3.0.3/Firmware/GD32F30x_standard_peripheral/Include"
+      ]
+    }
+  ],
+  "version": 4
+}
